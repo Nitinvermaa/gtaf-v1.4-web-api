@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite configfailurepolicy="continue" thread-count="1" parallel="tests" name="Failed suite [CHROME_Suite]">
+  <parameter name="executionType" value="WEB"/>
+  <parameter name="deviceId" value="c576309d-4f6a-4ebb-b1e0-bf1cb4facd48"/>
+  <parameter name="platform" value="WEB"/>
+  <listeners>
+    <listener class-name="com.gl.testngfw.execution.TestListener"/>
+    <listener class-name="com.gl.testngfw.execution.MyTransformer"/>
+  </listeners>
+  <test thread-count="1" parallel="tests" name="verifyCompanyFacts(failed)">
+    <parameter name="executorType" value="TESTNG"/>
+    <parameter name="testCaseUniqueId" value="CompanyFacts_01"/>
+    <parameter name="executionType" value="WEB"/>
+    <parameter name="deviceId" value="c576309d-4f6a-4ebb-b1e0-bf1cb4facd48"/>
+    <parameter name="platform" value="WEB"/>
+    <classes>
+      <class name="com.gtaf.globallogic.website.poc.platforms.web.scripts.CompanyFactsTests">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="startServer"/>
+          <include name="setup"/>
+          <include name="afterSuite"/>
+          <include name="verifyCompanyFacts"/>
+          <include name="dispose"/>
+          <include name="afterClass"/>
+        </methods>
+      </class> <!-- com.gtaf.globallogic.website.poc.platforms.web.scripts.CompanyFactsTests -->
+    </classes>
+  </test> <!-- verifyCompanyFacts(failed) -->
+</suite> <!-- Failed suite [CHROME_Suite] -->

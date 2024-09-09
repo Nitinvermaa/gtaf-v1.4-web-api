@@ -1,0 +1,527 @@
+{
+  "executionId": "1234",
+  "suiteName": "LocalSuite",
+  "properties": [
+    {
+      "android": {
+        "deviceIp": {
+          "label": "Device ip",
+          "value": "",
+          "description": "",
+          "hide": true
+        },
+        "devicePort": {
+          "label": "Device port",
+          "value": "",
+          "description": "",
+          "hide": true
+        },
+        "packageName": {
+          "label": "Package Name",
+          "value": "com.android.vending",
+          "description": "App Package Name",
+          "hide": true
+        },
+        "activityName": {
+          "label": "Activity Name",
+          "value": "com.google.android.finsky.activities.MainActivity",
+          "description": "",
+          "hide": false
+        }
+      },
+      "ios": {
+        "deviceIp": {
+          "label": "Device ip",
+          "value": "",
+          "description": "",
+          "hide": true
+        },
+        "devicePort": {
+          "label": "Device port",
+          "value": "",
+          "description": "",
+          "hide": true
+        },
+        "bundleID": {
+          "label": "Bundle Id",
+          "value": "com.globallogic.apps.glo",
+          "description": "",
+          "hide": false
+        },
+        "iosWebkitProxyPath": {
+          "label": "iOSWebKit Proxy Path",
+          "value": "",
+          "description": "",
+          "hide": true
+        }
+      },
+      "web": {
+        "browserDriverPath": {
+          "label": "browser Driver Path",
+          "value": "C:\\Users\\rashmi.z\\Downloads\\chromedriver-win64\\chromedriver.exe",
+          "description": "",
+          "hide": true
+        },
+        "browserList": {
+          "label": "Browser List",
+          "value": "Chrome",
+          "description": "",
+          "hide": false
+        },
+        "headless": {
+          "label": "Headless execution",
+          "value": "false",
+          "description": "",
+          "hide": false
+        }
+      },
+      "windows": {
+        "windowsApp": {
+          "label": "Windows application name",
+          "value": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App",
+          "description": "",
+          "hide": false
+        }
+      },
+      "api": {
+        "executionServer": {
+          "label": "Execution Server",
+          "value": "",
+          "description": "",
+          "hide": true
+        },
+        "enableAPIConsoleLog": {
+          "label": "API console logs",
+          "value": "true",
+          "description": "Display API console logs",
+          "hide": true
+        }
+      },
+      "projectConfig": {
+        "Username": {
+          "label": "User Name",
+          "value": "rashmi.c",
+          "description": "",
+          "hide": false
+        },
+        "Search": {
+          "label": "Search",
+          "value": "gdgfdfdgf",
+          "description": "",
+          "hide": false
+        },
+        "API_BaseURL": {
+          "label": "API_BaseURL",
+          "value": "https://reqres.in",
+          "description": "",
+          "hide": false
+        },
+        "Env": {
+          "label": "Env",
+          "value": "QA",
+          "description": "",
+          "hide": false
+        },
+        "usersEndPoint": {
+          "label": "usersEndPoint",
+          "value": "/api/users/",
+          "description": "",
+          "hide": false
+        },
+        "getusersEndPoint": {
+          "label": "getusersEndPoint",
+          "value": "/api/users/101",
+          "description": "",
+          "hide": false
+        },
+        "Username1": {
+          "label": "Username1",
+          "value": "rashmi.b",
+          "description": "",
+          "hide": false
+        },
+        "Password": {
+          "label": "Password",
+          "value": "RashAvani@9",
+          "description": "",
+          "hide": false
+        },
+        "BaseURL": {
+          "label": "BaseURL",
+          "value": "https://www.globallogic.com/",
+          "description": "",
+          "hide": false
+        },
+        "Password1": {
+          "label": "Password1",
+          "value": "password",
+          "description": "",
+          "hide": false
+        }
+      },
+      "framework": {
+        "useJenkins": {
+          "label": "Use Jenkins",
+          "value": "false",
+          "description": "",
+          "hide": false
+        },
+        "browserMobProxyLocation": {
+          "label": "Browser MobProxy Location",
+          "value": "C:/Projects/browsermob-proxy-2.1.4-bin/browsermob-proxy-2.1.4/bin/browsermob-proxy.bat",
+          "description": "",
+          "hide": true
+        },
+        "retryFailedTestCount": {
+          "label": "Retry Failed TestCount",
+          "value": "0",
+          "description": "",
+          "hide": false
+        },
+        "ffmpgeVideo": {
+          "label": "ffmpgeVideo",
+          "value": "false",
+          "description": "",
+          "hide": false
+        },
+        "testSuiteName": {
+          "label": "Test Suite Name",
+          "value": "Regression",
+          "description": "",
+          "hide": true
+        },
+        "executionType": {
+          "label": "Execution Type",
+          "value": "WEB,API",
+          "description": "",
+          "hide": false
+        },
+        "recordVideo": {
+          "label": "Record Video",
+          "value": "false",
+          "description": "",
+          "hide": true
+        },
+        "apiServerUrl": {
+          "label": "Framework API Url",
+          "value": "http://localhost:8292/",
+          "description": "",
+          "hide": true
+        },
+        "instances": {
+          "label": "instances",
+          "value": "1",
+          "description": "",
+          "hide": true
+        },
+        "captureDeviceLogs": {
+          "label": "Capture Device Logs",
+          "value": "false",
+          "description": "",
+          "hide": false
+        },
+        "executionMode": {
+          "label": "Execution Type",
+          "value": "parallel",
+          "description": "",
+          "hide": true
+        },
+        "gafUserName": {
+          "label": "User Name",
+          "value": "admin",
+          "description": "",
+          "hide": true
+        },
+        "useDB": {
+          "label": "Use DB",
+          "value": "false",
+          "description": "",
+          "hide": false
+        },
+        "projectID": {
+          "label": "projectID",
+          "value": "demo-unique-key",
+          "description": "",
+          "hide": true
+        },
+        "nodeService": {
+          "label": "Use Jenkins Node Service",
+          "value": "false",
+          "description": "",
+          "hide": true
+        },
+        "gafPassword": {
+          "label": "Password",
+          "value": "password",
+          "description": "",
+          "hide": false
+        },
+        "sendMailReport": {
+          "description": "",
+          "hide": true,
+          "label": "Send Mail Report",
+          "value": "false"
+        },
+        "executeFor": {
+          "label": "ExecuteFor",
+          "value": "WEB,API",
+          "description": "",
+          "hide": false
+        },
+        "gafCloud": {
+          "label": "GAF Cloud",
+          "value": "false",
+          "description": "Selenium grid support",
+          "hide": true
+        },
+        "appiumServices": {
+          "label": "Use Appium Service",
+          "value": "true",
+          "description": "",
+          "hide": true
+        },
+        "useNetworkProxy": {
+          "label": "BrowserMobProxy Required",
+          "value": "false",
+          "description": "",
+          "hide": false
+        },
+        "useLocalHost": {
+          "label": "local host for grid",
+          "value": "true",
+          "hide": true
+        },
+        "debugMode": {
+          "label": "Debug Mode",
+          "value": "false",
+          "description": "",
+          "hide": true
+        },
+        "cloudHubURL": {
+          "label": "cloudHubURL",
+          "value": "http://172.30.111.55:30822/wd/hub",
+          "description": "Cloud hub Url",
+          "hide": true
+        },
+        "useCloudDevice": {
+          "label": "useCloudDevice",
+          "value": "false",
+          "description": "Use cloud devices i.e PCloudy,Browserstack",
+          "hide": true
+        },
+        "cloudType": {
+          "label": "cloudType",
+          "value": "ScaleQA",
+          "description": "Use cloud devices i.e PCloudy,Browserstack",
+          "hide": true
+        },
+        "isPlaywright": {
+          "label": "isPlaywright",
+          "value": "false",
+          "description": "use Playwright driver for web execution",
+          "hide": true
+        },
+        "excelSuiteFilePath": {
+          "label": "Test Suite Name",
+          "value": "",
+          "description": "",
+          "hide": true
+        }
+      },
+      "email": {
+        "footerText": {
+          "label": "Footer Text",
+          "value": "\u003cbr\u003e\u003cbr\u003eFor any further info/clarification please contact  \u003ca href\u003d\u0027mailto:rashmi.z@globallogic.com\u0027\u003eAutomation Team\u003c/a\u003e\u003cbr\u003e\u003cbr\u003eRegards,\u003cbr\u003eGlobalLogic Automation Team\u003c/font\u003e\u003c/body\u003e",
+          "description": "",
+          "hide": false
+        },
+        "featureWiseBreakUpLabel": {
+          "label": "FeatureWise BreakUp Label",
+          "value": "Feature Wise BreakUp :",
+          "description": "",
+          "hide": false
+        },
+        "mailCCRecipients": {
+          "label": "CC",
+          "value": "",
+          "description": "",
+          "hide": false
+        },
+        "mailWelcomeMessage": {
+          "label": "Mail Welcome Message",
+          "value": "Hi All, Please find below the execution report",
+          "description": "",
+          "hide": false
+        },
+        "mailBCCRecipients": {
+          "label": "BCC",
+          "value": "",
+          "description": "",
+          "hide": false
+        },
+        "startTimeLabel": {
+          "label": "Start Time Label",
+          "value": "Start Time :",
+          "description": "",
+          "hide": false
+        },
+        "executionTimeHeader": {
+          "label": "Execution Time Header",
+          "value": "Test Execution Time",
+          "description": "",
+          "hide": false
+        },
+        "endTimeLabel": {
+          "label": "End Time Label",
+          "value": "End Time :",
+          "description": "",
+          "hide": false
+        },
+        "passPerBgColor": {
+          "label": "Pass Per BgColor",
+          "value": "#e0e0d1",
+          "description": "",
+          "hide": false
+        },
+        "mailSubject": {
+          "label": "Subject",
+          "value": "GlobalLogic API Test Execution Report",
+          "description": "",
+          "hide": false
+        },
+        "mailHeader": {
+          "label": "Header",
+          "value": "GlobalLogic API Test Execution Report",
+          "description": "",
+          "hide": false
+        },
+        "environmentDetailsLabel": {
+          "label": "Environment Details Label",
+          "value": "Environment Details :",
+          "description": "",
+          "hide": false
+        },
+        "showEnvironmentDetails": {
+          "label": "Show Environment Details",
+          "value": "true",
+          "description": "",
+          "hide": false
+        },
+        "failBgColor": {
+          "label": "Fail BgColor",
+          "value": "RED",
+          "description": "",
+          "hide": false
+        },
+        "neBgColor": {
+          "label": "Skip",
+          "value": "GREY",
+          "description": "",
+          "hide": false
+        },
+        "mailLogoImage": {
+          "label": "Logo",
+          "value": "email/GlobalLogicLogo.png",
+          "description": "",
+          "hide": false
+        },
+        "passBgColor": {
+          "label": "Pass BgColor",
+          "value": "GREEN",
+          "description": "",
+          "hide": false
+        },
+        "showFeatureWiseBreakUp": {
+          "label": "Show FeatureWise BreakUp",
+          "value": "true",
+          "description": "",
+          "hide": false
+        },
+        "executionSummaryLabel": {
+          "label": "Execution Summary Label",
+          "value": "Execution Summary :",
+          "description": "",
+          "hide": false
+        },
+        "showExecutionSummary": {
+          "label": "Show Execution Summary",
+          "value": "true",
+          "description": "",
+          "hide": false
+        },
+        "mailToRecipients": {
+          "label": "To",
+          "value": "rashmi.z@globallogic.com",
+          "description": "",
+          "hide": false
+        }
+      }
+    }
+  ],
+  "testCases": {
+  "CHROME": {
+    "executionMode": "PARALLEL",
+    "suite": "",
+    "testCaseIds": [
+      {
+        "testCaseUniqueID": "CompanyFacts_01",
+        "instances": "1",
+        "parameterUpdate": false
+      },{
+        "testCaseUniqueID": "AutoConsult_02",
+        "instances": "1",
+        "parameterUpdate": false
+      },{
+        "testCaseUniqueID": "AboutDetails_03",
+        "instances": "1",
+        "parameterUpdate": false
+      }
+    ],
+    "device": [
+      {
+        "deviceId": "",
+        "deviceName": "CHROME",
+        "deviceVersion": "",
+        "deviceType": "WEB",
+        "executionType": "WEB",
+        "hostName": "NAG1-LHP-N76246"
+      }
+    ],
+    "executionDevices": [],
+    "mobileBrowser": false
+  },
+    "API": {
+      "executionMode": "PARALLEL",
+      "suite": "",
+      "testCaseIds": [
+        {
+          "testCaseUniqueID": "ListOfUsers_01",
+          "instances": "1",
+          "parameterUpdate": false
+        },
+        {
+          "testCaseUniqueID": "AddUser_02",
+          "instances": "1",
+          "parameterUpdate": false
+        },
+        {
+          "testCaseUniqueID": "GetUser_03",
+          "instances": "1",
+          "parameterUpdate": false
+        }
+      ],
+      "device": [
+        {
+          "deviceId": "",
+          "deviceName": "API",
+          "deviceVersion": "",
+          "deviceType": "API",
+          "executionType": "API",
+          "hostName": "NAG1-LHP-N76246"
+        }
+      ],
+      "executionDevices": [],
+      "mobileBrowser": false
+    }
+  }
+}

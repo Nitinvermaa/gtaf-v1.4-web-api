@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-06-19T12:15:16 IST" name="API_Suite" finished-at="2024-06-19T12:15:21 IST" duration-ms="4551">
+    <groups>
+    </groups>
+    <test started-at="2024-06-19T12:15:16 IST" name="addUser" finished-at="2024-06-19T12:15:19 IST" duration-ms="3197">
+      <class name="com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135]" started-at="2024-06-19T12:15:16 IST" name="setup" finished-at="2024-06-19T12:15:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[86b56e7e-1b5d-4bda-9004-078165f2312b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext,java.lang.reflect.Method,[Ljava.lang.Object;)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135]" started-at="2024-06-19T12:15:16 IST" name="beforeMethod" finished-at="2024-06-19T12:15:17 IST" duration-ms="692" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2c6b46d8]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser.addUser() throws com.gl.testngfw.logging.VerificationFailException]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@6473342]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="addUser()[pri:2, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135]" started-at="2024-06-19T12:15:17 IST" name="addUser" finished-at="2024-06-19T12:15:19 IST" duration-ms="2439" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addUser -->
+        <test-method is-config="true" signature="dispose(org.testng.ITestResult)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135]" started-at="2024-06-19T12:15:19 IST" name="dispose" finished-at="2024-06-19T12:15:19 IST" duration-ms="16" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addUser status=SUCCESS method=addUser.addUser()[pri:2, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispose -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser@402a6135]" started-at="2024-06-19T12:15:19 IST" name="afterClass" finished-at="2024-06-19T12:15:19 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.addUser -->
+    </test> <!-- addUser -->
+    <test started-at="2024-06-19T12:15:19 IST" name="getListOfUsers" finished-at="2024-06-19T12:15:21 IST" duration-ms="1338">
+      <class name="com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails">
+        <test-method is-config="true" signature="startServer(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:16 IST" name="startServer" finished-at="2024-06-19T12:15:16 IST" duration-ms="37" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[86b56e7e-1b5d-4bda-9004-078165f2312b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startServer -->
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:19 IST" name="setup" finished-at="2024-06-19T12:15:19 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[API]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[86b56e7e-1b5d-4bda-9004-078165f2312b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext,java.lang.reflect.Method,[Ljava.lang.Object;)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:19 IST" name="beforeMethod" finished-at="2024-06-19T12:15:19 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@178f7e7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails.getListOfUsers() throws com.gl.testngfw.logging.VerificationFailException]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@134dcf5f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="getListOfUsers()[pri:1, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:19 IST" name="getListOfUsers" finished-at="2024-06-19T12:15:20 IST" duration-ms="883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getListOfUsers -->
+        <test-method is-config="true" signature="dispose(org.testng.ITestResult)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:20 IST" name="dispose" finished-at="2024-06-19T12:15:20 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getListOfUsers status=SUCCESS method=usersDetails.getListOfUsers()[pri:1, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispose -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext,java.lang.reflect.Method,[Ljava.lang.Object;)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:20 IST" name="beforeMethod" finished-at="2024-06-19T12:15:20 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@178f7e7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails.getUserNo101() throws com.gl.testngfw.logging.VerificationFailException]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[[Ljava.lang.Object;@e4b422e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="getUserNo101()[pri:3, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:20 IST" name="getUserNo101" finished-at="2024-06-19T12:15:21 IST" duration-ms="405" status="FAIL">
+          <exception class="com.gl.testngfw.logging.VerificationFailException">
+            <message>
+              <![CDATA[Verify Success Status
+ VERIFICATION FAILS BETWEEN OBJECTS: 
+Expected: is <200>
+     but: was <404>]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.gl.testngfw.logging.VerificationFailException: Verify Success Status
+ VERIFICATION FAILS BETWEEN OBJECTS: 
+Expected: is <200>
+     but: was <404>
+at com.gl.testngfw.logging.Verify.fail(Verify.java:186)
+at com.gl.testngfw.logging.Verify.verifyEquals(Verify.java:88)
+at com.gl.testngfw.logging.Verify.verifyEquals(Verify.java:115)
+at com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails.getUserNo101(usersDetails.java:62)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1589)
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.gl.testngfw.logging.VerificationFailException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUserNo101 -->
+        <test-method is-config="true" signature="dispose(org.testng.ITestResult)[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:21 IST" name="dispose" finished-at="2024-06-19T12:15:21 IST" duration-ms="14" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getUserNo101 status=FAILURE method=usersDetails.getUserNo101()[pri:3, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dispose -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:21 IST" name="afterClass" finished-at="2024-06-19T12:15:21 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails@311dc06]" started-at="2024-06-19T12:15:21 IST" name="afterSuite" finished-at="2024-06-19T12:15:21 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails -->
+    </test> <!-- getListOfUsers -->
+  </suite> <!-- API_Suite -->
+</testng-results>

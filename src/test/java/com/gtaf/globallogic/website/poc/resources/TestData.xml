@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testdata>
+    <record>
+        <element name="Username" value="Vimal Jaiswal"/>
+        <element name="Password" value="50000.0"/>
+    </record>
+    <record>
+        <element name="Username" value="Vimal Jaiswal"/>
+        <element name="Password" value="50000.0"/>
+    </record>
+    <record>
+        <element name="Username" value="Vimal Jaiswal"/>
+        <element name="Password" value="50000.0"/>
+    </record>
+</testdata>

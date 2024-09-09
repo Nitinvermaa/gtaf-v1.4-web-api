@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite configfailurepolicy="continue" thread-count="1" parallel="tests" name="Failed suite [API_Suite]">
+  <parameter name="executionType" value="API"/>
+  <parameter name="deviceId" value="86b56e7e-1b5d-4bda-9004-078165f2312b"/>
+  <parameter name="platform" value="API"/>
+  <listeners>
+    <listener class-name="com.gl.testngfw.execution.TestListener"/>
+    <listener class-name="com.gl.testngfw.execution.MyTransformer"/>
+  </listeners>
+  <test thread-count="1" parallel="tests" name="getListOfUsers(failed)">
+    <parameter name="executorType" value="TESTNG"/>
+    <parameter name="testCaseUniqueId" value="ListOfUsers_01"/>
+    <parameter name="executionType" value="API"/>
+    <parameter name="deviceId" value="86b56e7e-1b5d-4bda-9004-078165f2312b"/>
+    <parameter name="platform" value="API"/>
+    <classes>
+      <class name="com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="startServer"/>
+          <include name="setup"/>
+          <include name="afterSuite"/>
+          <include name="dispose"/>
+          <include name="getUserNo101"/>
+          <include name="afterClass"/>
+        </methods>
+      </class> <!-- com.gtaf.globallogic.website.poc.platforms.api.smoke_test_suite.usersDetails -->
+    </classes>
+  </test> <!-- getListOfUsers(failed) -->
+</suite> <!-- Failed suite [API_Suite] -->
