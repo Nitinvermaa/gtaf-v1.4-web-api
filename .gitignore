@@ -64,3 +64,12 @@ node_modules/
 # Environment files
 .env
 .env.local
+
+# Credentials and secrets
+email/.credentials/
+**/.credentials/
+**/StoredCredential
+**/client_secret.json
+**/*credentials*
+**/*secret*
+**/*token*
