@@ -32,7 +32,7 @@
     },
     "executionType": {
       "label": "Execution Type",
-      "value": "API",
+      "value": "WEB,API",
       "description": "",
       "hide": false
     },
@@ -171,7 +171,7 @@
   "web": {
     "browserDriverPath": {
       "label": "browser Driver Path",
-      "value": "C:\\Users\\rashmi.z\\Downloads\\chromedriver-win64\\chromedriver.exe",
+      "value": "",
       "description": "",
       "hide": true
     },
@@ -441,7 +441,7 @@
     },
     "BaseURL": {
       "label": "BaseURL",
-      "value": "https://www.globallogic.com/",
+      "value": "https://author-p115973-e1140754.adobeaemcloud.com/ui#/aem/sites.html/content/nni/us/en",
       "description": "",
       "hide": false
     },

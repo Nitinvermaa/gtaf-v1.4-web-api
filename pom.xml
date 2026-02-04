@@ -33,11 +33,6 @@
    </repositories>
     <dependencies>
         <dependency>
-            <groupId>com.gl.gtaf</groupId>
-            <artifactId>GTAF</artifactId>
-            <version>1.4.0</version>
-        </dependency>
-        <dependency>
             <groupId>com.github.tomakehurst</groupId>
             <artifactId>wiremock</artifactId>
             <version>3.0.0-beta-2</version>
@@ -46,9 +41,10 @@
         <dependency>
             <groupId>com.gl.gtaf</groupId>
             <artifactId>GTAF</artifactId>
-            <version>1.4.1</version>
-            <scope>test</scope>
+            <version>1.4.3</version>
+<!--            <scope>test</scope>-->
         </dependency>
+
     </dependencies>
     <build>
         <finalName>AutomationFramework</finalName>

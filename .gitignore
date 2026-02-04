@@ -1,0 +1,66 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# Test Output
+test-output/
+Reports/
+Profile/
+*.log
+
+# Extracted JAR (temporary extraction)
+extracted_jar/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Compiled classes
+*.class
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+!email/*.png
+
+# Reports
+*.html
+!test-output/**/*.html
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Logs
+logs/
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local

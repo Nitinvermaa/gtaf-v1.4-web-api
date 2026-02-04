@@ -58,7 +58,7 @@
       "web": {
         "browserDriverPath": {
           "label": "browser Driver Path",
-          "value": "C:\\Users\\rashmi.z\\Downloads\\chromedriver-win64\\chromedriver.exe",
+          "value": "",
           "description": "",
           "hide": true
         },
@@ -148,7 +148,7 @@
         },
         "BaseURL": {
           "label": "BaseURL",
-          "value": "https://www.globallogic.com/",
+          "value": "https://author-p115973-e1140754.adobeaemcloud.com/ui#/aem/sites.html/content/nni/us/en",
           "description": "",
           "hide": false
         },
@@ -257,10 +257,10 @@
           "hide": false
         },
         "sendMailReport": {
-          "description": "",
-          "hide": true,
           "label": "Send Mail Report",
-          "value": "false"
+          "value": "true",
+          "description": "",
+          "hide": true
         },
         "executeFor": {
           "label": "ExecuteFor",
@@ -315,16 +315,16 @@
           "description": "Use cloud devices i.e PCloudy,Browserstack",
           "hide": true
         },
-        "isPlaywright": {
-          "label": "isPlaywright",
-          "value": "false",
-          "description": "use Playwright driver for web execution",
-          "hide": true
-        },
         "excelSuiteFilePath": {
           "label": "Test Suite Name",
           "value": "",
           "description": "",
+          "hide": true
+        },
+        "isPlaywright": {
+          "label": "isPlaywright",
+          "value": "false",
+          "description": "use Playwright driver for web execution",
           "hide": true
         }
       },
@@ -459,53 +459,12 @@
     }
   ],
   "testCases": {
-  "CHROME": {
-    "executionMode": "PARALLEL",
-    "suite": "",
-    "testCaseIds": [
-      {
-        "testCaseUniqueID": "CompanyFacts_01",
-        "instances": "1",
-        "parameterUpdate": false
-      },{
-        "testCaseUniqueID": "AutoConsult_02",
-        "instances": "1",
-        "parameterUpdate": false
-      },{
-        "testCaseUniqueID": "AboutDetails_03",
-        "instances": "1",
-        "parameterUpdate": false
-      }
-    ],
-    "device": [
-      {
-        "deviceId": "",
-        "deviceName": "CHROME",
-        "deviceVersion": "",
-        "deviceType": "WEB",
-        "executionType": "WEB",
-        "hostName": "NAG1-LHP-N76246"
-      }
-    ],
-    "executionDevices": [],
-    "mobileBrowser": false
-  },
     "API": {
       "executionMode": "PARALLEL",
       "suite": "",
       "testCaseIds": [
         {
-          "testCaseUniqueID": "ListOfUsers_01",
-          "instances": "1",
-          "parameterUpdate": false
-        },
-        {
-          "testCaseUniqueID": "AddUser_02",
-          "instances": "1",
-          "parameterUpdate": false
-        },
-        {
-          "testCaseUniqueID": "GetUser_03",
+          "testCaseUniqueID": "1",
           "instances": "1",
           "parameterUpdate": false
         }
@@ -517,7 +476,32 @@
           "deviceVersion": "",
           "deviceType": "API",
           "executionType": "API",
-          "hostName": "NAG1-LHP-N76246"
+          "hostName": "NAG1-LHP-N89389",
+          "cloudDevice": false
+        }
+      ],
+      "executionDevices": [],
+      "mobileBrowser": false
+    },
+    "CHROME": {
+      "executionMode": "PARALLEL",
+      "suite": "",
+      "testCaseIds": [
+        {
+          "testCaseUniqueID": "Novo_01",
+          "instances": "1",
+          "parameterUpdate": false
+        }
+      ],
+      "device": [
+        {
+          "deviceId": "",
+          "deviceName": "CHROME",
+          "deviceVersion": "",
+          "deviceType": "WEB",
+          "executionType": "WEB",
+          "hostName": "NAG1-LHP-N89389",
+          "cloudDevice": false
         }
       ],
       "executionDevices": [],
