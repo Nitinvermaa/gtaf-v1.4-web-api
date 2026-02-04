@@ -26,9 +26,6 @@ Reports/
 Profile/
 *.log
 
-# Extracted JAR (temporary extraction)
-extracted_jar/
-
 # OS
 .DS_Store
 Thumbs.db
